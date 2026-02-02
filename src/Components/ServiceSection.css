@@ -1,0 +1,322 @@
+/* 
+service section */
+
+.services-fp {
+  background-color: #f9f9f9;
+  border-top: 1px solid #e9eaeb;
+  border-bottom: 1px solid #e9eaeb;
+  padding: 100px 0;
+  margin-top: 200px;
+
+
+
+}
+
+/* Section Title */
+.services-fp .section-title-wrap {
+  background: transparent;      /* remove blue background */
+  border-radius: 0;
+  padding: 0;
+  margin-top: -300px;
+}
+
+.services-fp .section-title-wrap h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;                  /* black title */
+}
+
+.services-fp .avatar-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 100px;
+margin-left: 700px;
+  object-fit: cover;
+  border: 2px solid #ffffff; 
+  z-index: 10;  
+  margin-top: 250px; /* subtle image border */
+}
+
+
+/* ---------- Service Card ---------- */
+.services-thumb-fp {
+  background: #fff;
+  border: 1px solid #e5e5e5;          
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  padding: 24px 24px 140px 24px;      
+  transition: all 0.4s ease;
+  height: 100%;
+}
+
+.services-thumb-fp h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+/* Hover */
+.services-thumb-fp:hover {
+  border-color: #03a4ed;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Bottom Row Offset ---------- */
+.services-thumb-up {
+  bottom: 20px;
+  margin-bottom: -20px;
+  position: relative;
+}
+
+.services-fp .section-title-wrap {
+  background: none;         
+  padding: 0;                
+  margin-bottom: 0 !important; 
+}
+
+
+/* ---------- Icon ---------- */
+.services-icon-wrap {
+  border: 1px solid #e9eaeb;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  height: 55%;
+  transform: rotate(-35deg) translateY(55px);
+  transition: all 0.4s ease;
+}
+
+.services-icon {
+  font-size: 80px;
+  color: #717275;
+}
+
+.services-thumb-fp:hover .services-icon-wrap {
+  background: #03a4ed;
+  border-color: #03a4ed;
+}
+
+.services-thumb-fp:hover .services-icon {
+  color: #fff;
+}
+
+/* ---------- Price ---------- */
+.services-price-wrap {
+  background: #fe3f40;
+  border-radius: 20px;
+  padding: 6px 16px;
+  position: relative;
+}
+
+.services-price-text {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.services-price-overlay {
+  background: #03a4ed;
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-bottom-left-radius: 100%;
+}
+
+/* ---------- Button ---------- */
+.custom-border-btn {
+  background: transparent;
+  border: 2px solid #e9eaeb;
+  color: #717275;
+  border-radius: 100px;
+  font-weight: 700;
+  padding: 10px 22px;
+  transition: 0.3s;
+}
+
+.custom-border-btn:hover {
+  background: #03a4ed;
+  border-color: #03a4ed;
+  color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991px) {
+  .services-thumb-up {
+    bottom: 0;
+    margin-bottom: 0;
+  }
+
+  .services-thumb-fp {
+    padding: 24px 24px 120px 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .services-fp {
+    padding: 80px 0;
+  }
+
+  .services-thumb-fp h3 {
+    font-size: 22px;
+  }
+
+  .services-icon {
+    font-size: 60px;
+  }
+}
+/* 
+---------------------------------------------
+Features Section (Chain App Dev Style)
+--------------------------------------------- 
+*/
+
+.features-section {
+    padding: 120px 0;
+    background-color: #fff;
+}
+
+.section-heading-chain {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 60px;
+}
+
+.section-heading-chain h4 {
+    color: #2a2a2a;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.section-heading-chain h4 em {
+    font-style: normal;
+    color: #03a4ed;
+}
+
+.section-heading-chain img {
+    width: 45px;
+    height: 2px;
+}
+
+.section-heading-chain p {
+    margin-top: 15px;
+    color: #717275;
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.service-item-chain {
+    position: relative;
+    z-index: 1;
+    padding: 30px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 10px;
+    border-top-right-radius: 50px;
+    transition: all 0.3s;
+    margin-bottom: 30px;
+}
+
+.service-item-chain .icon {
+    margin-left: 0px;
+    margin-bottom: 30px;
+    background-repeat: no-repeat;
+    width: 50px;
+    height: 50px;
+    transition: all 0.3s;
+}
+
+.service-item-chain h4 {
+    transition: all 0.3s;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 15px;
+}
+
+.service-item-chain p {
+    transition: all 0.3s;
+    font-size: 15px;
+    color: #717275;
+    margin-bottom: 20px;
+    line-height: 26px;
+}
+
+.service-item-chain:hover h4,
+.service-item-chain:hover p,
+.service-item-chain:hover .text-button-chain a {
+    color: #fff;
+}
+/* 
+.first-service .icon {
+    background-image: url(../assets/images/service-icon-01.png);
+}
+
+.first-service:hover .icon {
+    background-image: url(../assets/images/service-icon-hover-01.png);
+}
+
+.second-service .icon {
+    background-image: url(../assets/images/service-icon-02.png);
+}
+
+.second-service:hover .icon {
+    background-image: url(../assets/images/service-icon-hover-02.png);
+}
+
+.third-service .icon {
+    background-image: url(../assets/images/service-icon-03.png);
+}
+
+.third-service:hover .icon {
+    background-image: url(../assets/images/service-icon-hover-03.png);
+}
+
+.fourth-service .icon {
+    background-image: url(../assets/images/service-icon-04.png);
+}
+
+.fourth-service:hover .icon {
+    background-image: url(../assets/images/service-icon-hover-04.png);
+} */
+
+
+
+.text-button-chain a {
+    font-size: 15px;
+    color: #03a4ed;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.text-button-chain a i {
+    margin-left: 5px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.text-button-chain a:hover i {
+    margin-left: 10px;
+}
+
+@media (max-width: 991px) {
+    .service-item-chain {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .features-section {
+        padding: 80px 0;
+    }
+
+    .section-heading-chain h4 {
+        font-size: 24px;
+    }
+}
